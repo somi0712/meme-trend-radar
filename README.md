@@ -2,6 +2,16 @@
 
 브랜드와 공공기관 홍보 담당자가 밈을 쓸 시점을 판단하도록 돕습니다. 네이버 검색 추세로 일간 생애 단계를 계산하고, 여성 25~34세와 틱톡 보조 신호를 타이밍 배지에 반영합니다. 기존 유튜브 댓글 역풍 분류, BERTopic 기준선, 맥락 카드 RAG, EXAONE ReAct는 댓글 반응과 위험을 설명하는 근거로 이어집니다. 판정과 카피 허용 여부는 규칙으로 계산합니다.
 
+
+## 발표 보충 자료
+
+- [전체 구조와 네이버·유튜브 데이터의 역할](docs/pipeline-data.md)
+- [생애 단계 설정 근거와 타이밍 배지](docs/lifecycle.md)
+- [역풍의 정의와 댓글 반응 분류](docs/backlash.md)
+- [맥락 카드를 쓰는 이유와 카드 선정](docs/context-cards.md)
+- [LLM의 역할과 비교 실험](docs/llm-role.md)
+- [각 모델의 역할과 관련 논문 5편](docs/models-and-papers.md)
+- [발표 슬라이드·대본·예상 질문과 답변](presentation/README.md)
 ## 웹앱 실행
 
 ```bash
