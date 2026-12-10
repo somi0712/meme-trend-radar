@@ -1,0 +1,17 @@
+﻿id,name,included,reason,split
+H01,힙사사돈,True,,evaluation
+H02,매끈매끈 카니,True,,evaluation
+H03,두쫀쿠,True,,calibration
+H04,운동 많이 된다,True,,evaluation
+H05,강남 옵 헤이,False,정점 수준 부족,evaluation
+H06,멘탈이 나가버렸습니다,False,정점 수준 부족,calibration
+H07,아기 원숭이 펀치,True,,evaluation
+H08,봄동비빔밥,True,,evaluation
+H09,젤리얼먹,True,,calibration
+H10,빅 가이 챌린지,False,정점 수준 부족,evaluation
+H11,필수 호신술,False,정점 수준 부족,evaluation
+H12,CU 감자숭이 히퍼,True,,calibration
+H13,자려고 누웠는데 양의지,True,,evaluation
+H14,밀레니얼 PR팀 vs 젠지 소셜팀,False,정점 수준 부족,evaluation
+H15,배우 도전 1일차,False,정점 수준 부족,calibration
+H16,멀리갈리,False,정점 수준 부족,evaluation

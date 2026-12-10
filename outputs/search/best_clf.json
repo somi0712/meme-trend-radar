@@ -1,0 +1,15 @@
+{
+  "config": {
+    "type": "classic",
+    "feature": "e5-base",
+    "model": "LinearSVM C=3 w=None",
+    "threshold": 0.3,
+    "search_f1": 0.6745785123966942,
+    "re_f1": 0.6339198435972629,
+    "re_macro": 0.7109301902054659,
+    "test_f1": 0.6,
+    "test_macro": 0.7148378191856453,
+    "baseline": false
+  },
+  "description": "e5-base + LinearSVM C=3 w=None (th=0.3)"
+}

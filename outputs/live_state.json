@@ -1,0 +1,47 @@
+{
+  "discovery": {
+    "ok": true,
+    "fetched_at": "2026-12-08T21:42:14+09:00",
+    "session": "20261208-214203",
+    "detail": "영상 788개(인기 차트 435개 포함) · 해시태그 1394개 (카탈로그 밖 1361개)",
+    "path": "/home/20243679/l.l.m/개인 프로젝트/밈 트렌드 레이더/outputs/00_live_discovery.csv",
+    "action": "새로 수집",
+    "sec": 11
+  },
+  "usage": {
+    "ok": true,
+    "fetched_at": "2026-12-08T22:04:24+09:00",
+    "session": "20261208-214203",
+    "detail": "밈 29개 · 영상 638개 · 댓글 38,428건",
+    "path": "/home/20243679/l.l.m/개인 프로젝트/밈 트렌드 레이더/data/20261208",
+    "action": "새로 수집",
+    "sec": 359
+  },
+  "comments": {
+    "ok": true,
+    "fetched_at": "2026-12-09T02:29:12+09:00",
+    "session": "20261209-022004",
+    "detail": "댓글 47,315건 · 영상 207개",
+    "path": "/home/20243679/l.l.m/개인 프로젝트/밈 트렌드 레이더/data/youtube_meme_comments_raw_20261209.csv",
+    "action": "새로 수집",
+    "sec": 544
+  },
+  "naver": {
+    "ok": true,
+    "fetched_at": "2026-12-09T02:30:40+09:00",
+    "session": "20261209-022004",
+    "detail": "일간 검색량 153,300행",
+    "path": "/home/20243679/l.l.m/개인 프로젝트/밈 트렌드 레이더/outputs/memeta/live_raw.csv",
+    "action": "새로 수집",
+    "sec": 88
+  },
+  "titles": {
+    "ok": true,
+    "fetched_at": "2026-12-08T22:05:47+09:00",
+    "session": "20261208-214203",
+    "detail": "주간 제목 표본 갱신",
+    "path": "/home/20243679/l.l.m/개인 프로젝트/밈 트렌드 레이더/outputs/memeta/youtube_weekly.csv",
+    "action": "새로 수집",
+    "sec": 0
+  }
+}

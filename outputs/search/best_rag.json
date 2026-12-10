@@ -1,0 +1,24 @@
+{
+  "config": {
+    "embedding": "ko-sroberta",
+    "tokenizer": "bi+word",
+    "k1": 1.5,
+    "b": 0.75,
+    "cand_k": 10,
+    "rrf_k": 60,
+    "w_dense": 1,
+    "w_bm25": 4
+  },
+  "n_configs": 113275,
+  "n_questions": 26,
+  "best": {
+    "Hit@1": 1.0,
+    "Hit@3": 1.0,
+    "MRR": 1.0
+  },
+  "loo": {
+    "MRR": 0.9615384615384616,
+    "Hit@3": 1.0
+  },
+  "tied_best": 241
+}

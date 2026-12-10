@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+*.backup.ipynb
+saved_models/
+
+.env
+
+.pytest_cache/
+.venv/
+.mypy_cache/
+*.log
+outputs/now_embeddings.npy
+data/*/cache/

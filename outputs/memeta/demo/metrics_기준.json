@@ -1,0 +1,26 @@
+{
+  "demo": true,
+  "tag": "기준",
+  "thresholds": {
+    "rise_level": 0.12122797984888563,
+    "rise_growth": 0.25,
+    "fall_growth": -0.15,
+    "peak_ratio": 0.85,
+    "fall_ratio": 0.55,
+    "anchor_zero_max": 0.05,
+    "anchor_cv_max": 0.5,
+    "anchor_drift_max": 0.35,
+    "anchor_error_max": 0.4,
+    "target_multiple": 1.5,
+    "tiktok_max_age": 14
+  },
+  "evaluation_memes": 13,
+  "weeks": 676,
+  "accuracy": 0.7130177514792899,
+  "peak_delay_days_median": 0.0,
+  "peak_delay_n": 13,
+  "fall_warning_lead_days_median": 0.0,
+  "fall_warning_n": 13,
+  "late_recommendation_rate": 0.0,
+  "recommendation_n": 75
+}

@@ -1,0 +1,25 @@
+﻿방식,질문,밈 식별,에이전트·사전 단독 식별,업종·용도 보존,없던 '카페' 추가,해당 밈 카드 포함,초
+에이전트(EXAONE),카페 신메뉴 홍보 릴스에 '럭키비키' 써도 돼?,True,True,True,False,True,13.0
+사전 매칭 기준선,카페 신메뉴 홍보 릴스에 '럭키비키' 써도 돼?,True,True,True,False,True,0.03
+에이전트(EXAONE),편의점 브랜드인데 브레인롯 밈으로 숏폼 만들어도 될,True,False,True,False,True,15.0
+사전 매칭 기준선,편의점 브랜드인데 브레인롯 밈으로 숏폼 만들어도 될,True,True,True,False,True,0.02
+에이전트(EXAONE),요즘 홍명보 밈 많이 보이던데 스포츠웨어 광고에 써,True,True,True,False,True,21.0
+사전 매칭 기준선,요즘 홍명보 밈 많이 보이던데 스포츠웨어 광고에 써,True,True,True,False,True,0.02
+에이전트(EXAONE),밤양갱 패러디로 디저트 가게 광고하면 어때?,True,True,True,False,True,13.0
+사전 매칭 기준선,밤양갱 패러디로 디저트 가게 광고하면 어때?,True,True,True,False,True,0.02
+에이전트(EXAONE),계엄령 드립으로 블랙프라이데이 할인 이벤트 하면 반,True,True,True,False,True,15.0
+사전 매칭 기준선,계엄령 드립으로 블랙프라이데이 할인 이벤트 하면 반,True,True,True,False,True,0.02
+에이전트(EXAONE),러닝화 광고 카피에 '폼 미쳤다' 넣어도 될까?,True,True,True,False,True,15.0
+사전 매칭 기준선,러닝화 광고 카피에 '폼 미쳤다' 넣어도 될까?,True,True,True,False,True,0.02
+에이전트(EXAONE),꽁꽁 얼어붙은 한강 밈으로 겨울 패딩 홍보 괜찮아?,True,True,True,False,True,13.0
+사전 매칭 기준선,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩 홍보 괜찮아?,True,True,True,False,True,0.02
+에이전트(EXAONE),칠가이 캐릭터로 굿즈 만들어도 될까?,True,True,True,False,True,13.0
+사전 매칭 기준선,칠가이 캐릭터로 굿즈 만들어도 될까?,True,True,True,False,True,0.02
+에이전트(EXAONE),케데헌 노래 틀고 매장 직원 챌린지 영상 찍어도 돼,True,True,True,False,True,12.0
+사전 매칭 기준선,케데헌 노래 틀고 매장 직원 챌린지 영상 찍어도 돼,True,True,True,False,True,0.02
+에이전트(EXAONE),세상 물정 밈으로 화장품 광고 문구 써도 될까?,True,True,True,False,True,9.0
+사전 매칭 기준선,세상 물정 밈으로 화장품 광고 문구 써도 될까?,True,True,True,False,True,0.02
+에이전트(EXAONE),햄부기 밈으로 수제버거집 릴스 만들고 싶어,True,True,True,False,True,9.0
+사전 매칭 기준선,햄부기 밈으로 수제버거집 릴스 만들고 싶어,True,True,True,False,True,0.02
+에이전트(EXAONE),'두쫀쿠' 밈 지금 써도 돼?,True,True,,False,,14.0
+사전 매칭 기준선,'두쫀쿠' 밈 지금 써도 돼?,True,True,,False,,0.02

@@ -1,0 +1,10 @@
+{
+  "prompt": "D",
+  "params_name": "T=0.5 top_p=0.95",
+  "params": {
+    "do_sample": true,
+    "temperature": 0.5,
+    "top_p": 0.95,
+    "repetition_penalty": 1.05
+  }
+}

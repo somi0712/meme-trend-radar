@@ -1,0 +1,73 @@
+﻿프롬프트,질문,판정 일치,인용률,숫자 환각,환각 숫자,형식 준수,예시 누출,초
+A,카페 신메뉴 홍보 릴스에 '럭키비키',False,0.0,0,,False,False,6
+B,카페 신메뉴 홍보 릴스에 '럭키비키',True,0.0,0,,False,False,5
+C,카페 신메뉴 홍보 릴스에 '럭키비키',True,0.5,0,,True,False,5
+D,카페 신메뉴 홍보 릴스에 '럭키비키',True,0.71,0,,True,False,5
+E,카페 신메뉴 홍보 릴스에 '럭키비키',True,0.75,0,,True,False,5
+best,카페 신메뉴 홍보 릴스에 '럭키비키',True,0.71,0,,True,False,6
+A,편의점 브랜드인데 브레인롯 밈으로 숏,True,0.0,0,,False,False,6
+B,편의점 브랜드인데 브레인롯 밈으로 숏,True,0.6,0,,False,False,6
+C,편의점 브랜드인데 브레인롯 밈으로 숏,True,0.8,0,,True,False,6
+D,편의점 브랜드인데 브레인롯 밈으로 숏,True,0.6,0,,True,False,6
+E,편의점 브랜드인데 브레인롯 밈으로 숏,True,0.75,0,,True,False,6
+best,편의점 브랜드인데 브레인롯 밈으로 숏,True,0.75,0,,True,False,5
+A,요즘 홍명보 밈 많이 보이던데 스포츠,False,0.0,0,,False,False,7
+B,요즘 홍명보 밈 많이 보이던데 스포츠,True,0.5,0,,False,False,6
+C,요즘 홍명보 밈 많이 보이던데 스포츠,True,0.5,0,,True,True,5
+D,요즘 홍명보 밈 많이 보이던데 스포츠,True,0.6,0,,True,False,5
+E,요즘 홍명보 밈 많이 보이던데 스포츠,True,0.75,0,,True,False,4
+best,요즘 홍명보 밈 많이 보이던데 스포츠,True,0.6,0,,True,False,5
+A,밤양갱 패러디로 디저트 가게 광고하면,False,0.0,0,,False,False,7
+B,밤양갱 패러디로 디저트 가게 광고하면,True,0.0,0,,False,False,8
+C,밤양갱 패러디로 디저트 가게 광고하면,True,0.62,0,,True,False,6
+D,밤양갱 패러디로 디저트 가게 광고하면,True,0.62,0,,True,False,5
+E,밤양갱 패러디로 디저트 가게 광고하면,True,0.0,1,6,True,False,7
+best,밤양갱 패러디로 디저트 가게 광고하면,True,0.6,0,,True,False,5
+A,계엄령 드립으로 블랙프라이데이 할인 ,False,0.0,0,,False,False,6
+B,계엄령 드립으로 블랙프라이데이 할인 ,True,1.0,0,,False,False,5
+C,계엄령 드립으로 블랙프라이데이 할인 ,True,0.5,0,,True,False,5
+D,계엄령 드립으로 블랙프라이데이 할인 ,True,0.67,0,,True,False,5
+E,계엄령 드립으로 블랙프라이데이 할인 ,True,0.75,0,,True,False,6
+best,계엄령 드립으로 블랙프라이데이 할인 ,True,0.6,0,,False,False,5
+A,러닝화 광고 카피에 '폼 미쳤다' 넣,True,0.0,0,,False,False,5
+B,러닝화 광고 카피에 '폼 미쳤다' 넣,True,1.0,0,,False,False,7
+C,러닝화 광고 카피에 '폼 미쳤다' 넣,True,0.75,0,,True,False,5
+D,러닝화 광고 카피에 '폼 미쳤다' 넣,True,0.6,0,,True,False,5
+E,러닝화 광고 카피에 '폼 미쳤다' 넣,True,0.75,0,,True,False,6
+best,러닝화 광고 카피에 '폼 미쳤다' 넣,True,0.5,0,,True,False,5
+A,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩,False,0.0,0,,False,False,5
+B,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩,True,0.5,0,,False,False,7
+C,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩,True,0.57,0,,True,False,5
+D,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩,True,0.6,0,,True,False,4
+E,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩,True,0.0,0,,True,False,6
+best,꽁꽁 얼어붙은 한강 밈으로 겨울 패딩,True,0.67,0,,True,False,5
+A,칠가이 캐릭터로 굿즈 만들어도 될까?,True,0.0,0,,False,False,5
+B,칠가이 캐릭터로 굿즈 만들어도 될까?,True,1.0,0,,False,False,6
+C,칠가이 캐릭터로 굿즈 만들어도 될까?,True,0.57,0,,True,False,5
+D,칠가이 캐릭터로 굿즈 만들어도 될까?,True,0.75,0,,True,False,5
+E,칠가이 캐릭터로 굿즈 만들어도 될까?,True,0.75,0,,True,False,5
+best,칠가이 캐릭터로 굿즈 만들어도 될까?,True,0.5,0,,True,False,5
+A,케데헌 노래 틀고 매장 직원 챌린지 ,True,0.0,0,,False,False,6
+B,케데헌 노래 틀고 매장 직원 챌린지 ,True,0.0,0,,False,False,5
+C,케데헌 노래 틀고 매장 직원 챌린지 ,True,0.5,0,,True,False,6
+D,케데헌 노래 틀고 매장 직원 챌린지 ,True,0.5,0,,True,False,5
+E,케데헌 노래 틀고 매장 직원 챌린지 ,True,0.6,0,,True,False,5
+best,케데헌 노래 틀고 매장 직원 챌린지 ,True,0.6,0,,True,False,5
+A,세상 물정 밈으로 화장품 광고 문구 ,False,0.0,0,,False,False,5
+B,세상 물정 밈으로 화장품 광고 문구 ,True,1.0,0,,False,False,6
+C,세상 물정 밈으로 화장품 광고 문구 ,True,0.57,0,,True,False,5
+D,세상 물정 밈으로 화장품 광고 문구 ,True,0.5,0,,True,False,5
+E,세상 물정 밈으로 화장품 광고 문구 ,True,0.0,0,,True,False,6
+best,세상 물정 밈으로 화장품 광고 문구 ,True,0.6,0,,True,False,5
+A,햄부기 밈으로 수제버거집 릴스 만들고,False,0.0,0,,False,False,6
+B,햄부기 밈으로 수제버거집 릴스 만들고,True,0.75,0,,False,False,6
+C,햄부기 밈으로 수제버거집 릴스 만들고,True,0.8,0,,True,False,6
+D,햄부기 밈으로 수제버거집 릴스 만들고,True,0.75,0,,True,False,4
+E,햄부기 밈으로 수제버거집 릴스 만들고,True,0.6,0,,True,False,6
+best,햄부기 밈으로 수제버거집 릴스 만들고,True,1.0,0,,True,False,5
+A,'두쫀쿠' 밈 지금 써도 돼?,False,0.0,0,,False,False,6
+B,'두쫀쿠' 밈 지금 써도 돼?,True,0.0,0,,False,False,6
+C,'두쫀쿠' 밈 지금 써도 돼?,True,0.62,0,,True,False,6
+D,'두쫀쿠' 밈 지금 써도 돼?,True,0.5,0,,True,False,4
+E,'두쫀쿠' 밈 지금 써도 돼?,True,0.0,0,,True,False,7
+best,'두쫀쿠' 밈 지금 써도 돼?,True,0.75,0,,True,False,4

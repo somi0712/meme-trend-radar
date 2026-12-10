@@ -1,0 +1,20 @@
+{
+  "embedding": "e5-base",
+  "n_neighbors": 5,
+  "n_components": 10,
+  "min_cluster_size": 160,
+  "min_samples": 10,
+  "method": "eom",
+  "n_topics": 53,
+  "outlier_ratio": 0.39089370043660343,
+  "max_share": 0.04769966437969646,
+  "dbcv": 0.3390912016325739,
+  "silhouette": 0.6026562452316284,
+  "umap_sec": 12.4,
+  "prescore": 0.8706995412844036,
+  "npmi": -0.30306170237571556,
+  "diversity": 0.9509433962264151,
+  "score2": 0.78,
+  "ari": 0.3714438326041718,
+  "score": 0.6938775510204082
+}

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEMETA · 밈 트렌드 레이더</title>
+<style>
+:root{--bg:#F4F7FD;--card:#fff;--line:#E4E9F2;--ink:#0E1726;--muted:#6F7B91;--blue:#1E5EFF;--blue-soft:#EAF1FF;
+--red:#E54B4B;--red-soft:#FDECEC;--gray:#99A2B2;--gray-soft:#F0F2F6;--amber:#F5A20A;--amber-soft:#FFF5E0;--green:#19B37A;--green-soft:#E6F7EF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.logo{width:32px;height:32px;border-radius:9px;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center}
+.brand{font-weight:800;letter-spacing:.02em}.sub{color:var(--muted);font-size:13px}
+nav{margin-left:auto;display:flex;gap:4px}
+nav button{border:0;background:none;padding:20px 14px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+nav button.on{color:var(--ink);font-weight:600;border-color:var(--blue)}
+.hero{padding:40px 0 8px}
+.eyebrow{display:inline-block;background:var(--blue-soft);color:var(--blue);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+h1{font-size:34px;line-height:1.25;margin:14px 0 6px;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--blue)}
+.lead{color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:28px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stat b{font-size:26px;font-variant-numeric:tabular-nums;display:block}.stat span{color:var(--muted);font-size:13px}
+.stat i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.ask{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.ask label{font-weight:600;font-size:14px}
+.row{display:flex;gap:10px;margin-top:10px}
+input{flex:1;border:1px solid var(--line);border-radius:10px;padding:13px 14px;font:inherit;outline:none}
+input:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.btn{border:0;background:var(--blue);color:#fff;border-radius:10px;padding:0 22px;font:inherit;font-weight:600;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted);cursor:pointer}
+.chip:hover{border-color:var(--blue);color:var(--blue)}
+.result{margin:18px 0 48px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:none}
+.verdict{display:flex;gap:20px;align-items:center;padding:24px 26px;border-bottom:1px solid var(--line)}
+.light{display:flex;flex-direction:column;gap:6px;background:#1A2233;padding:8px;border-radius:12px}
+.light span{width:18px;height:18px;border-radius:50%;background:#3A4357}
+.v-name{color:var(--muted);font-size:13px}.v-badge{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.v-why{margin-top:2px}
+.ev{display:grid;grid-template-columns:1.4fr 1fr 1fr}
+.ev>div{padding:22px 26px;border-right:1px solid var(--line)}.ev>div:last-child{border:0}
+.ev h4{margin:0 0 4px;font-size:13px;color:var(--muted);font-weight:600}
+.ev .big{font-size:22px;font-weight:700}
+.ev p{margin:6px 0 0;color:var(--muted);font-size:13px}
+.legend{display:flex;gap:12px;font-size:12px;color:var(--muted);margin-top:6px}.legend i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:4px;vertical-align:middle}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.foot{padding:14px 26px;background:#FAFBFE;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:16px 0 48px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);font-size:14px}
+th{background:#FAFBFE;color:var(--muted);font-weight:600;font-size:13px}
+td.num{font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.filters .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.comparison{margin:20px 0 0;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.comparison label{display:flex;align-items:center;gap:8px;font-weight:600}
+.comparison input{flex:none}
+.comparison p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.table-wrap{overflow-x:auto}
+.hidden{display:none}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.ev{grid-template-columns:1fr}.ev>div{border-right:0;border-bottom:1px solid var(--line)}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">M</div><div class="brand">MEMETA</div><div class="sub">밈 트렌드 레이더</div>
+<nav><button class="on" data-tab="ask">밈 질문</button><button data-tab="board">전체 판정</button><button data-tab="how">판정 방법</button></nav></div></header>
+
+<main class="wrap">
+<section class="hero">
+<span class="eyebrow" id="data-date">저장된 판정</span>
+<h1>이 밈, <em>지금 광고에 써도 될까?</em></h1>
+<p class="lead">검색 추세(타이밍) · 직접 언급 댓글(반응) · 맥락 카드(위험) 세 가지 근거로 판정합니다.</p>
+<div class="stats" id="stats"></div>
+</section>
+<p id="setup">시연 데이터가 이 파일에 없습니다. 같은 폴더의 <a href="memeta_demo.html">memeta_demo.html</a>을 Chrome에서 열어 주세요. 해당 파일이 없으면 <code>py web/build_demo_html.py</code>로 생성할 수 있습니다.</p>
+<noscript><p>시연하려면 Chrome에서 JavaScript 실행을 허용해 주세요.</p></noscript>
+<div id="demo" class="hidden">
+
+<section id="tab-ask">
+<div class="ask">
+<label for="q">밈 이름과 용도</label>
+<div class="row"><input id="q" placeholder="예: 연애의 조건 챌린지로 카페 신메뉴 릴스 만들어도 돼?" autocomplete="off"><button class="btn" id="go">판정 보기</button></div>
+<div class="chips" id="examples"></div>
+</div>
+<div class="result" id="result"></div>
+</section>
+
+<section id="tab-board" class="hidden">
+<div class="comparison"><label><input type="checkbox" id="compare">빨강·회색을 초록으로 가정</label>
+<p id="comparison-status" role="status">저장된 판정 결과</p></div>
+<div class="filters" id="filters"></div>
+<div class="table-wrap"><table><thead><tr><th>밈</th><th>배지</th><th>검색 단계</th><th>위험</th><th class="num">직접 언급</th><th class="num">역풍 예측</th><th>업종</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+
+<section id="tab-how" class="hidden">
+<table><thead><tr><th>#</th><th>조건 (위에서부터 먼저 걸리는 규칙 하나로 결정)</th><th>배지</th></tr></thead><tbody>
+<tr><td>1</td><td>위험 빨강 또는 검색 단계 ‘정점 이후’</td><td><span class="tag" style="background:var(--red-soft);color:var(--red)">사용 비추천</span></td></tr>
+<tr><td>2</td><td>단계 ‘관찰 중’ 또는 위험 회색 (근거 보강 중)</td><td><span class="tag" style="background:var(--blue-soft);color:var(--blue)">적기 대기</span></td></tr>
+<tr><td>3</td><td>단계 ‘정점’</td><td><span class="tag" style="background:var(--amber-soft);color:#B4740A">막차 주의</span></td></tr>
+<tr><td>4</td><td>여성 25~34세 급상승 + 위험 초록</td><td><span class="tag" style="background:var(--green-soft);color:var(--green)">타깃 한정 활용</span></td></tr>
+<tr><td>5</td><td>상승·재소비 + 틱톡 상승 + 위험 초록</td><td><span class="tag" style="background:var(--green-soft);color:var(--green)">지금 활용</span></td></tr>
+<tr><td>6</td><td>그 밖의 모든 경우</td><td><span class="tag" style="background:var(--amber-soft);color:#B4740A">초기 테스트</span></td></tr>
+</tbody></table>
+<p class="lead" style="margin:-32px 0 48px">LLM 은 판정하지 않습니다. 화면의 판정과 숫자는 저장된 규칙 결과와 근거 원문입니다.</p>
+</section>
+</div>
+</main>
+
+<script id="memeta-data" type="application/json"><!-- MEMETA_DATA --></script>
+<script>
+function init(payload) {
+const M=payload.memes;
+const B={"사용 비추천":{c:"var(--red)",s:"var(--red-soft)",t:"var(--red)",l:0},"판정 보류":{c:"var(--gray)",s:"var(--gray-soft)",t:"#5F6B7D",l:-1},"적기 대기":{c:"var(--blue)",s:"var(--blue-soft)",t:"var(--blue)",l:1},
+"막차 주의":{c:"var(--amber)",s:"var(--amber-soft)",t:"#B4740A",l:1},"초기 테스트":{c:"var(--amber)",s:"var(--amber-soft)",t:"#B4740A",l:1},
+"타깃 한정 활용":{c:"var(--green)",s:"var(--green-soft)",t:"var(--green)",l:2},"지금 활용":{c:"var(--green)",s:"var(--green-soft)",t:"var(--green)",l:2}};
+const RISK={"초록":"var(--green)","노랑":"var(--amber)","빨강":"var(--red)","회색":"var(--gray)"};
+const $=s=>document.querySelector(s);
+$("#setup").classList.add("hidden");
+$("#demo").classList.remove("hidden");
+$("#data-date").textContent="검색량 기준일 "+payload.date;
+const escapeHTML=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tag=b=>`<span class="tag" style="background:${B[b].s};color:${B[b].t}">${b}</span>`;
+const pct=v=>v==null?"—":(v*100).toFixed(1)+"%";
+const badgeOrder=["지금 활용","타깃 한정 활용","초기 테스트","막차 주의","적기 대기","사용 비추천"];
+
+// stats
+const cnt={};M.forEach(m=>cnt[m.badge]=(cnt[m.badge]||0)+1);
+$("#stats").innerHTML=`<div class="stat"><b>${M.length}</b><span>추적 중인 최신 밈</span></div>`+
+badgeOrder.filter(b=>cnt[b]).map(b=>`<div class="stat"><b>${cnt[b]}</b><span><i style="background:${B[b].c}"></i>${b}</span></div>`).join("")+
+`<div class="stat"><b>${M.reduce((a,m)=>a+m.n,0).toLocaleString()}</b><span>직접 언급 댓글</span></div>`;
+
+// examples
+["연애의 조건 챌린지로 카페 신메뉴 릴스","줴줴이야 밈으로 편의점 광고","L을 가져가로 게임 이벤트 홍보","두쫀쿠 밈 지금 써도 돼?"].forEach(e=>{
+ const c=document.createElement("button");c.className="chip";c.textContent=e;c.onclick=()=>{$("#q").value=e;ask()};$("#examples").appendChild(c)});
+
+function find(q){const s=q.replace(/\s/g,"");let best=null,len=0;
+ for(const m of M) for(const n of [m.name,...m.aliases]){const k=n.replace(/\s/g,"");if(k&&s.includes(k)&&k.length>len){best=m;len=k.length}}return best}
+
+function spark(m){const W=360,H=96,P=6;const a=m.all.slice(-52),w=m.w.slice(-52);
+ const mx=Math.max(1e-9,...a.map(x=>x[1]),...w.map(x=>x[1]));
+ const path=(d,c,f)=>{if(!d.length)return"";const pts=d.map((x,i)=>[P+i*(W-2*P)/Math.max(1,d.length-1),H-P-(x[1]/mx)*(H-2*P)]);
+  const line="M"+pts.map(p=>p.map(v=>v.toFixed(1)).join(",")).join("L");
+  return (f?`<path d="${line}L${pts.at(-1)[0]},${H-P}L${P},${H-P}Z" fill="${c}" opacity=".10"/>`:"")+`<path d="${line}" fill="none" stroke="${c}" stroke-width="2"/>`+
+  (f?`<circle cx="${pts.at(-1)[0]}" cy="${pts.at(-1)[1]}" r="3.5" fill="${c}"/>`:"")};
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}">${path(w,"#8B7CF6",false)}${path(a,"#1E5EFF",true)}</svg>
+ <div class="legend"><span><i style="background:#1E5EFF"></i>전체</span><span><i style="background:#8B7CF6"></i>여성 25~34세</span><span>최근 1년 주간 평균</span></div>`}
+
+function why(m){if(m.risk==="빨강")return"맥락 위험이 빨강입니다.";if(m.stage==="정점 이후")return"검색 관심이 정점을 지났습니다. 지금은 새 밈을 고르는 편이 효과적입니다.";
+ if(m.stage==="관찰 중")return"검색 신호를 쌓는 중입니다. 다음 수집에서 상승 신호가 확인되면 판정이 바뀝니다.";if(m.risk==="회색")return"맥락 카드 근거를 보강하는 중입니다.";
+ if(m.stage==="상승 초입")return"막 떠오르는 단계입니다. 작은 규모로 먼저 시험해 보세요.";return m.stage_reason}
+
+function light(b){const l=B[b].l;return `<div class="light">${["var(--red)","var(--amber)","var(--green)"].map((c,i)=>`<span style="${i===l?`background:${c}`:""}"></span>`).join("")}</div>`}
+
+function ask(){const q=$("#q").value.trim();if(!q)return;const m=find(q);const r=$("#result");r.style.display="block";
+ if(!m){r.innerHTML=`<div class="verdict">${light("판정 보류")}<div><div class="v-name">입력: ${escapeHTML(q)}</div><div class="v-badge" style="color:#5F6B7D">판정 보류</div>
+ <div class="v-why">추적 중인 밈 ${M.length}개에서 찾을 수 없습니다.</div></div></div>
+ <div class="foot">추적 중인 밈은 ‘전체 판정’ 탭에서 확인할 수 있습니다.</div>`;return}
+ const b=B[m.badge];
+ r.innerHTML=`<div class="verdict">${light(m.badge)}<div><div class="v-name">${escapeHTML(m.name)}</div><div class="v-badge" style="color:${b.t}">${m.badge}</div><div class="v-why">${escapeHTML(why(m))}</div></div></div>
+ <div class="ev">
+ <div><h4>① 타이밍 · 네이버 검색 추세</h4><div class="big">${escapeHTML(m.stage)}</div>${spark(m)}<p>${escapeHTML(m.stage_reason)}</p></div>
+ <div><h4>② 반응 · 직접 언급 댓글</h4><div class="big">${m.n?m.n.toLocaleString()+"건":"—"}</div><p>${m.n?`그중 역풍 예측 ${pct(m.rate)}`:"직접 언급 댓글이 없습니다"}</p><p>실제 사용: ${escapeHTML(m.usage||"—")}${m.usage_latest?` · 최근 ${escapeHTML(m.usage_latest)}`:""}</p></div>
+ <div><h4>③ 맥락 · 위험 카드</h4><div class="big"><span style="color:${RISK[m.risk]||"inherit"}">●</span> ${escapeHTML(m.risk)}</div><p>${escapeHTML(m.risk_reason)}</p></div>
+ </div><div class="foot">연결 업종: ${escapeHTML(m.industries||"—")} · 먼저 충족한 조건으로 배지 결정</div>`}
+$("#go").onclick=ask;$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.isComposing)ask()});
+
+// board
+let F="전체";
+function board(){
+ const comparing=$("#compare").checked;
+ const data=M.map(m=>comparing&&["빨강","회색"].includes(m.risk)
+   ? {...m,risk:"초록",badge:m.green_badge,originalRisk:m.risk} : m);
+ const counts=badgeOrder.map(b=>[b,data.filter(m=>m.badge===b).length]).filter(([,n])=>n>0);
+ $("#comparison-status").textContent=(comparing?"가정 결과 · ":"저장된 결과 · ")+counts.map(([b,n])=>b+" "+n+"개").join(" · ");
+ const filters=[["전체",data.length],...counts];
+ if(!filters.some(([b])=>b===F))F="전체";
+ $("#filters").replaceChildren(...filters.map(([f,n])=>{
+   const c=document.createElement("button");c.className="chip"+(f===F?" on":"");c.textContent=f+" "+n;
+   c.onclick=()=>{F=f;board();$("#filters .on").focus()};return c;
+ }));
+ $("#rows").innerHTML=data.filter(m=>F==="전체"||m.badge===F)
+   .sort((a,b)=>badgeOrder.indexOf(a.badge)-badgeOrder.indexOf(b.badge)||b.n-a.n)
+   .map(m=>`<tr><td>${escapeHTML(m.name)}</td><td>${tag(m.badge)}</td><td>${escapeHTML(m.stage)}</td><td><span style="color:${RISK[m.risk]}">●</span> ${escapeHTML(m.risk)}${m.originalRisk?" (원래 "+m.originalRisk+")":""}</td><td class="num">${m.n||"—"}</td><td class="num">${pct(m.rate)}</td><td>${escapeHTML(m.industries)}</td></tr>`).join("");
+}
+$("#compare").onchange=()=>{F="전체";board()};
+board();
+
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x===b));
+ ["ask","board","how"].forEach(t=>$("#tab-"+t).classList.toggle("hidden",t!==b.dataset.tab))});
+
+// #q=질문 또는 #tab=board 로 바로 열기 (시연 캡처용)
+const H=new URLSearchParams(location.hash.slice(1));
+if(H.get("q")){$("#q").value=H.get("q");ask();$(".stats").style.display="none"}
+Array.from(document.querySelectorAll("nav button")).find(b=>b.dataset.tab===H.get("tab"))?.click();
+}
+
+const embedded=document.getElementById("memeta-data").textContent.trim();
+if(embedded.startsWith("{"))init(JSON.parse(embedded));
+</script>
+</body>
+</html>
